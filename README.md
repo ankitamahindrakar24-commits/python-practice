@@ -6,6 +6,6 @@
 
 🌱 Currently learning Python, FastAPI, SQL, and AWS
 
-🚀 Interested in Backend Development and Cloud Computing
+🚀 Interested in Backend Development 
 
 📫 Connect with me on LinkedIn
